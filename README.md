@@ -56,6 +56,36 @@ The original dataset is retained locally and excluded from GitHub because of its
 | Dataset acquisition | KaggleHub |
 | Version control | Git, GitHub |
 
+## Power BI Dashboard Preview
+
+LoanTrack includes an interactive six-page Power BI dashboard built using PostgreSQL reporting views. It provides an overview of loan portfolio performance, repayment trends, credit risk, and recovery analysis.
+
+### 1. Portfolio Overview
+
+![Portfolio Overview](docs/screenshots/01_portfolio_overview.png)
+
+### 2. Repayment & Credit Risk
+
+![Repayment & Credit Risk](docs/screenshots/02_repayment_credit_risk.png)
+
+### 3. Portfolio & Risk Analysis
+
+![Portfolio & Risk Analysis](docs/screenshots/03_portfolio_risk_analysis.png)
+
+### 4. Grade-wise Portfolio Analysis
+
+![Grade-wise Portfolio Analysis](docs/screenshots/04_grade_analysis.png)
+
+### 5. Repayment & Collections Analysis
+
+![Repayment & Collections Analysis](docs/screenshots/05_repayment_collections.png)
+
+### 6. Recovery Analysis
+
+![Recovery Analysis](docs/screenshots/06_recovery_analysis.png)
+
+The complete Power BI dashboard is available at `dashboard/LoanTrack.pbix`.
+
 ## 5. Project Workflow
 
 The project was implemented in six phases.
