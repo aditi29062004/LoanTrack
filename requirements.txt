@@ -1,0 +1,18 @@
+﻿# LoanTrack - Python Dependencies
+# Python 3.11.9
+
+# Data Analysis
+pandas==3.1.2
+numpy==2.4.6
+
+# Data Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Jupyter Environment
+jupyter==1.1.1
+notebook==7.6.6
+ipykernel==7.4.0
+
+# Dataset Download
+kagglehub==1.0.3
